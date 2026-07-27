@@ -7,7 +7,7 @@ Pets made by myself
 |---|---|
 | [tayama-smoke](tayama-smoke/) | 田山小姐 —— 《躲在超市门口抽烟的二人》田山(同人非官方) |
 | [chizuru-mizuhara/striped-blouse](chizuru-mizuhara/striped-blouse/) | 水原千鹤（条纹衫）—— 《彼女、お借りします》第42卷封面造型(同人非官方) |
-| [curry-dog](curry-dog/) | 咖喱狗 —— aespa Winter 的白色毛绒小狗应援角色 |
+| [curry-dog](curry-dog/) | 咖喱狗 —— aespa Winter 的白色毛绒小狗应援角色（同人非官方） |
 
 ## Install (Codex desktop pet)
 
